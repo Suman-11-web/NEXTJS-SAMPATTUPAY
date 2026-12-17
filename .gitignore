@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+data/*.json
+*.log
+.DS_Store
+*.zip
+next-env.d.ts
+*.tsbuildinfo
